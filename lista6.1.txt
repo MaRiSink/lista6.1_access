@@ -1,0 +1,31 @@
+Z1--
+Update gracze set nazwisko = "Smith" WHERE id_gracza=1
+
+
+Z2--
+Update gracze set imie = NULL WHERE id_gracza = 32
+
+
+Z3--
+Update gracze set nazwisko = "Smith" WHERE nazwisko="Kowalski" OR nazwisko="Kowalska"
+
+
+Z4--
+
+SELECT
+    *
+FROM
+    gry
+WHERE
+    nazwa = "Catan"
+
+
+Update oceny set ocena = 10  WHERE id_gry=81
+
+
+Z5--
+Update gracze set imie = "Janusz", nazwisko = "Smith", wiek = 67
+
+
+Z6--
+Update oceny set ocena = 1, stan = "sprzedal"  WHERE id_gry<>81
