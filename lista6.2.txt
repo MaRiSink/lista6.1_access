@@ -1,0 +1,10 @@
+//Lista 6.2
+
+Z1--
+Delete * From gracze WHERE id_gracza=1;
+
+Z2--
+DELETE * FROM gry WHERE id_gry<>81
+
+Z3--
+DELETE * FROM oceny
